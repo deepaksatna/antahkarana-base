@@ -1,0 +1,24 @@
+# Author - Deepak Soni
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "antahkarana"
+version = "0.2.0"
+description = "A trainable continual-learning architecture (manas/buddhi/ahaṃkāra/citta) you train on your own data — no forgetting, novelty/zero-day detection, calibrated abstention."
+authors = [{ name = "Deepak Soni" }]
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "Apache-2.0" }
+keywords = ["continual-learning", "lifelong-learning", "catastrophic-forgetting", "ood", "lora", "antahkarana"]
+dependencies = ["torch>=2.0", "numpy"]
+
+[project.optional-dependencies]
+text = ["transformers>=4.40", "peft>=0.10"]
+
+[project.urls]
+Homepage = "https://huggingface.co/deepakdsoni/antahkarana-base"
+
+[tool.setuptools.packages.find]
+include = ["antahkarana*"]
